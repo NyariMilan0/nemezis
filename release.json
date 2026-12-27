@@ -1,16 +1,16 @@
 {
- "version": "0.18.0",
+ "version": "0.20.0",
  "date": "2026-12-27",
  "files": {
   "android": {
-   "name": "nemezis-0.18.0.apk",
-   "size": 126539124,
-   "sha256": "1577c5f83d0720fc3eed63be8b2ce73005a8ba145b14ec34c274141fafc90eec"
+   "name": "nemezis-0.20.0.apk",
+   "size": 130267166,
+   "sha256": "f06fa9627e420866febea6f09b76a10a5acd1e19efd1d9e56e6c9cfa25066f5c"
   },
   "pc": {
-   "name": "nemezis-0.18.0.zip",
-   "size": 109955873,
-   "sha256": "036f0ede370107afeba936bd58cc020d25e7521d8dc3bbfbe8b530148cada2e7"
+   "name": "nemezis-0.20.0.zip",
+   "size": 113672774,
+   "sha256": "d8cf50711eddbfc9634a56bff80233a3f141c0e1140bd009634d0bf2b692b7c7"
   }
  }
 }
