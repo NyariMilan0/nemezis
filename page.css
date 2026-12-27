@@ -35,6 +35,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .window{border:16px solid;border-image:url(img/window.png) 16 fill stretch;image-rendering:pixelated;padding:10px 12px}
 ol{margin:0;padding-left:1.3em}li{padding-left:.3em;margin-bottom:.5em}li::marker{color:var(--gold)}
 .window p{margin:1em 0 0;color:#bdb0dd}
+.window a{color:var(--gold);display:inline-block;padding:9px 0}
 
 .scene{display:flex;align-items:flex-end;min-height:min(45vw,760px);background:#12060f url(img/scene.webp) 40% 40%/cover}
 .scene div{width:100%;padding:clamp(150px,20vw,300px) max(5vw,16px) clamp(24px,3vw,44px);background:linear-gradient(#12060f00,#12060fe6 62%)}

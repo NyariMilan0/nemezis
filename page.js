@@ -20,7 +20,7 @@
         s.textContent = `${f.name.split('.').pop().toUpperCase()}, ${Math.round(f.size / 1e6)} MB`;
       }
       at('version').textContent = `${release.version}, ${new Date(release.date + 'T12:00').toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' })}`;
-      for (const id of ['android', 'pc']) at('hash-' + id).textContent = release.files[id].sha256;
+      for (const id of ['android', 'setup', 'pc']) at('hash-' + id).textContent = release.files[id].sha256;
     };
     at('language').addEventListener('click', () => {
       speak(root.dataset.lang === 'hu' ? 'en' : 'hu');

@@ -21,6 +21,11 @@
    "size": 140487639,
    "sha256": "404dd506ac73626e77eac75fcdfe5170b25a8b26a60620aadc312dd9bd1738a0"
   },
+  "setup": {
+   "name": "nemezis-setup-0.22.0.exe",
+   "size": 131628687,
+   "sha256": "d905f495288835b259032d7bad9f4b004d06b6e7b9ca7e024d33ed4632e8ebff"
+  },
   "pc": {
    "name": "nemezis-0.22.0.zip",
    "size": 123754491,
