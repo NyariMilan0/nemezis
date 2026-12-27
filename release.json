@@ -1,35 +1,35 @@
 {
- "version": "0.22.0",
+ "version": "0.23.0",
  "date": "2026-12-27",
  "news": {
   "hu": [
-   "A Csata menü húzható hadszíntér lett, a pályák pedig egy bejárható térképen sorakoznak.",
-   "Új a harc utáni összegző, és a karaktereket affinitás és osztály szerint is szűrheted.",
-   "Áttekinthető Küldetések menü: ládák útja, éremfal, naptár; és minden ritkaságnak saját, jól felismerhető kerete van.",
-   "Fiók: kétlépcsős belépés, eszközlista, korábbi állások, és regisztrációkor folytathatod a játékodat, vagy újat kezdhetsz."
+   "Új Csillagkapu: élő kapu, egyesével felfordítható kártyák, és a Legendary, a Mythic meg a Divine hősök érkezését külön jelenet sejteti.",
+   "Új hangok az egész játékban, térhatással.",
+   "Minden pályán látod, mekkora csapaterő kell hozzá; új a harci körjelző és a győzelmi képernyő.",
+   "Számítógépen sokkal részletesebb figurák, és választható képfrissítés: 144 kép másodpercenként vagy még több."
   ],
   "en": [
-   "The Battle menu is now a battlefield you can drag, and stages sit on a map you travel.",
-   "There is a new battle summary, and you can filter characters by affinity and class.",
-   "A clearer Quests menu with a chest track, a medal wall and a calendar, and every rarity now has its own frame.",
-   "Accounts: two-step login, a device list, earlier saves, and when signing up you can keep your game or start a new one."
+   "A new Star Gate: a living portal, cards you turn over one by one, and a special scene that hints when a Legendary, Mythic or Divine hero is coming.",
+   "New sounds across the whole game, now in stereo.",
+   "Every stage now shows how strong your team should be, with a new turn tracker in battle and a new victory screen.",
+   "Far more detailed characters on PC, and you can pick your frame rate: 144 frames per second or more."
   ]
  },
  "files": {
   "android": {
-   "name": "nemezis-0.22.0.apk",
-   "size": 140487639,
-   "sha256": "404dd506ac73626e77eac75fcdfe5170b25a8b26a60620aadc312dd9bd1738a0"
+   "name": "nemezis-0.23.0.apk",
+   "size": 146796903,
+   "sha256": "6aa3bba364d4926104fc993c2d5527156e3c70f5343cff591dce2f1619d9870f"
   },
   "setup": {
-   "name": "nemezis-setup-0.22.0.exe",
-   "size": 131628687,
-   "sha256": "d905f495288835b259032d7bad9f4b004d06b6e7b9ca7e024d33ed4632e8ebff"
+   "name": "nemezis-setup-0.23.0.exe",
+   "size": 187925809,
+   "sha256": "4350c0185176990b52e4938b9470cef777ba8857da8d05626d271db93e5cb2f7"
   },
   "pc": {
-   "name": "nemezis-0.22.0.zip",
-   "size": 123754491,
-   "sha256": "1102c4e4ceea8db717496b0dea3c50150605bc938b995de5ed13052c5527ca70"
+   "name": "nemezis-0.23.0.zip",
+   "size": 180051613,
+   "sha256": "b72365f439f7d42b5e875de60170426ef2965e5920b2e651444fcdb1c6777587"
   }
  }
 }
