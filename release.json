@@ -1,16 +1,24 @@
 {
- "version": "0.20.0",
+ "version": "0.21.0",
  "date": "2026-12-27",
+ "news": {
+  "hu": [
+   "A játék induláskor magától megkeresi és letölti a frissítést."
+  ],
+  "en": [
+   "The game now looks for updates and downloads them when it starts."
+  ]
+ },
  "files": {
   "android": {
-   "name": "nemezis-0.20.0.apk",
-   "size": 130267166,
-   "sha256": "f06fa9627e420866febea6f09b76a10a5acd1e19efd1d9e56e6c9cfa25066f5c"
+   "name": "nemezis-0.21.0.apk",
+   "size": 130292294,
+   "sha256": "21ca49af6449c65926301b61158834a59d21f66196714f5ee7d8bf7c8c2282b1"
   },
   "pc": {
-   "name": "nemezis-0.20.0.zip",
-   "size": 113672774,
-   "sha256": "d8cf50711eddbfc9634a56bff80233a3f141c0e1140bd009634d0bf2b692b7c7"
+   "name": "nemezis-0.21.0.zip",
+   "size": 113691160,
+   "sha256": "c4e252203ae5eff8ed7051cbf57890eb0f48721063b450b811e41e674c30f6f6"
   }
  }
 }
