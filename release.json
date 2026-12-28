@@ -1,35 +1,33 @@
 {
- "version": "0.23.0",
- "date": "2026-12-27",
+ "version": "0.24.0",
+ "date": "2026-12-28",
  "news": {
   "hu": [
-   "Új Csillagkapu: élő kapu, egyesével felfordítható kártyák, és a Legendary, a Mythic meg a Divine hősök érkezését külön jelenet sejteti.",
-   "Új hangok az egész játékban, térhatással.",
-   "Minden pályán látod, mekkora csapaterő kell hozzá; új a harci körjelző és a győzelmi képernyő.",
-   "Számítógépen sokkal részletesebb figurák, és választható képfrissítés: 144 kép másodpercenként vagy még több."
+   "Minden hős és ellenfél másképp fogadja a könnyű, a nehéz, a kritikus és a mágikus ütést, és új mozdulattal tér ki vagy hárít.",
+   "A gyógyulás és az erősítés is látszik a figurák mozdulatain.",
+   "Illangó képessége új jelenetet kapott: napfogyatkozás, tizenkét kigyúló óra, és délben kirobban a nap."
   ],
   "en": [
-   "A new Star Gate: a living portal, cards you turn over one by one, and a special scene that hints when a Legendary, Mythic or Divine hero is coming.",
-   "New sounds across the whole game, now in stereo.",
-   "Every stage now shows how strong your team should be, with a new turn tracker in battle and a new victory screen.",
-   "Far more detailed characters on PC, and you can pick your frame rate: 144 frames per second or more."
+   "Every hero and enemy now reacts differently to light, heavy, critical and magic hits, with new moves for dodging and blocking.",
+   "Characters now visibly react when they are healed or strengthened.",
+   "Illango's ability has a new scene: a solar eclipse, twelve hours lighting up one by one, and the sun bursting out at noon."
   ]
  },
  "files": {
   "android": {
-   "name": "nemezis-0.23.0.apk",
-   "size": 146796903,
-   "sha256": "6aa3bba364d4926104fc993c2d5527156e3c70f5343cff591dce2f1619d9870f"
+   "name": "nemezis-0.24.0.apk",
+   "size": 146813683,
+   "sha256": "5852917e0c4db86e3e0041359575882950d83b72e9c4696423e53acd3aa41f1a"
   },
   "setup": {
-   "name": "nemezis-setup-0.23.0.exe",
-   "size": 187925809,
-   "sha256": "4350c0185176990b52e4938b9470cef777ba8857da8d05626d271db93e5cb2f7"
+   "name": "nemezis-setup-0.24.0.exe",
+   "size": 187939758,
+   "sha256": "c68ae29c1105113f16f741da037c8804507bd37105ad04b91c803ad022dbe06a"
   },
   "pc": {
-   "name": "nemezis-0.23.0.zip",
-   "size": 180051613,
-   "sha256": "b72365f439f7d42b5e875de60170426ef2965e5920b2e651444fcdb1c6777587"
+   "name": "nemezis-0.24.0.zip",
+   "size": 180065562,
+   "sha256": "07734fdac4322cda9e2635d0865e942e0a656bb4871f636775aba570feb98bf9"
   }
  }
 }
