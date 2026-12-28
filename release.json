@@ -1,36 +1,36 @@
 {
- "version": "0.26.0",
+ "version": "0.27.0",
  "date": "2026-12-28",
  "news": {
   "hu": [
-   "72 új hős, így már 222 idézhető: a Legendary, Mythic és Divine újaknak saját képességjelenete van, a Mythic és Divine hősöknek mozgó portréja is.",
-   "40 új háromfejezetes történet, a végén egy-egy skinnel.",
-   "8 új felszerelésszett, és a Táskában kiválasztható egy kívánt szett, amely háromszor gyakrabban esik.",
-   "Minden hős, ellenfél és boss új, angol nevet kapott, magyarul játszva is ez látszik. A hőseid megmaradnak, csak a nevük más."
+   "Fiókhoz elég egy felhasználónév és egy jelszó, az e-mail-cím nem kötelező. Cím nélkül a fiók azonnal kész.",
+   "Az új jelszót kétszer kell beírni, így egy elgépelés nem zár ki a fiókodból.",
+   "E-mail-címet később is megadhatsz a fiókodban: elfelejtett jelszónál ide küldünk kódot, cím nélkül nem pótolható.",
+   "A régi, e-mail-címes fiókok megmaradnak: a név helyére a címedet írd, vagy válassz hozzá felhasználónevet a fiókodban."
   ],
   "en": [
-   "72 new heroes, 222 to summon in all: new Legendary, Mythic and Divine ones have their own ability scenes, Mythic and Divine ones moving portraits too.",
-   "40 new three-chapter stories, each ending with a skin.",
-   "8 new gear sets, and a wished set you can pick in the Bag, which drops three times as often.",
-   "Every hero, enemy and boss now has one English name, the same in both languages. You keep all your heroes, only their names have changed."
+   "An account only needs a username and a password, the email address is optional. Without one the account is ready at once.",
+   "You type a new password twice, so a typo cannot lock you out of your account.",
+   "You can add an email address to your account later: we send a code there if you forget your password. Without one it cannot be replaced.",
+   "Older accounts made with an email still work: type the address in place of the name, or choose a username in your account."
   ]
  },
  "files": {
   "android": {
-   "name": "nemezis-0.26.0.apk",
-   "size": 154329359,
-   "sha256": "fdacfa876ef213c67d942c1885cafebe1ea67d7550b22a5b883056b610c67c60"
+   "name": "nemezis-0.27.0.apk",
+   "size": 154333455,
+   "sha256": "e3706ce034ea96eec424a9267b843803605691775571d249c9443c79a9c4b789"
   },
   "setup": {
-   "name": "nemezis-setup-0.26.0.exe",
-   "size": 203075388,
-   "sha256": "f1edc8fbfbb5d4df54184444f912198142fec38f58afc7b16f86bb1b3cfe3c04"
+   "name": "nemezis-setup-0.27.0.exe",
+   "size": 203080586,
+   "sha256": "9c802ddbd3d591a961ab30ce4ac8fa5e79509c7f50ab3bf18ec0ef619654cf52"
   },
   "pc": {
-   "name": "nemezis-0.26.0.zip",
-   "size": 195201192,
-   "sha256": "6fcc16e55955f11ca9cc538414d1efb2a0d1943a4eabb194204b67f687e9503d"
+   "name": "nemezis-0.27.0.zip",
+   "size": 195206390,
+   "sha256": "f995ac13373a120e6bd90b0f37dd424c77a382158cb9aa5523e500be9e94e918"
   }
  },
- "signature": "iMv45Y8cdvh7jaY+2lNn32tylOLq1NvWsZeegxLS1llAkRMxdWuN5c3uQ0oZo5ZX+yeucFIfPMYZzznoZo0l8rCCZ1dEEA01Juxl+qYLQJ2C1xpjJ+uDHUbRanvJYHrb/Dp9s9kEXgD6UE601QPUkb5oia2RLSJTCkJE22Nhm2hKyrdYaBp5C/nzvfh9vFtWXkpDR6ICqulh2q4eAx3Vq9DwYdHhYPffzXzBm24zFc4JJtM/xonDCqRvgUNOheNzmePxuj73WaptwQdWjn4LkIa9rUOUreVBFq2dfml6Djadxoh2r0IMMj9XJ1BJNBdKltJm5ZWiL5zLg/5kUoJ3UF9SCvrois1MupK1W6cu6z03e50/Sk5DABqNz6eQo8OxEeSf/PYf9GfwnNg6STKnNb9Qs7LINHL7rS7G1ckJy0q7ymsF/zFc2VT2R6YmqCuPgC8EOAmzmSGXrqEnR9I6aft7usPuVX43ZRhbbeASbnqmIettt8AgrF4frcygbxkj7MfEUbgzic2yktAX8W5bZx7t9C4ewYSBp6x9SiY9c81SJkp8R+ZD7O05r1CL5UImS4hvYj6Ise4cPy+HQMO+B6fQw0RsRThUA4QNG3FNyVWFgcSlPoVoSWniazYWdNU5dw86VrgnFy3GBVL34JcIbnBrGZ+ifs6ftRmNMcaK0eQ="
+ "signature": "e6meXiMQ2IGaKQ8p7P09VCBNiocXKKd6OTg3qdaGcQhdfyndEz3NCPiVRl61rEM+35nyG4I05YiO2q1fa28bln+7y3H0kZLXn9eJm3+OjVOzVnyMn8FpY4hUnEM1Ey+hyMfl3FeeGDoxB1q7mvuu227qbGzWE2BauGLjLQk9dloWAKPNOfvaTDKrEaC1amZBEQADKYT6ifeaG6tawWK6q9zdhjEAS2TVFyvayBvfV7/rJ1LIiiZp8go8pQl4+bcmq21vcWTHYEX9HyBesvM9LBmTMFb+qVx5EW8GMWylf/12X21RLIDtuC8kSkzW0hjxcRLWYRxIIXee8YRtbDit2C04hWK/CyR/GCs0oXF2dQPWSfUqGBdelOWFISA/7lElXXoGrQwxHGIgkeMcbgH0/fOuvPN1c0tEPA9Jv7QVmNf1mYFYH90uOoEYscfRWBMxa41LKcuJKiOuALUwTn772mBsOMBCmjm4ExxFB5X/vetzrIS79SxSnAaUx2zjyMMiynEZO24T0e1fm6MhpO14aSkB+jZvzq6Q1IcpfRWhs3HUJpYFWK5gmtZyjrojM242gg+USVxf7i+vGZHH+4no8SFV+pDdlUc47fxy1FQ5CEBq3Ay/H/WbQzxJndee/B7zFChwVWMmGJVXf534N/hjqwnckqhG8zSIgdprSptqxLo="
 }
