@@ -1,33 +1,36 @@
 {
- "version": "0.24.0",
+ "version": "0.25.0",
  "date": "2026-12-28",
  "news": {
   "hu": [
-   "Minden hős és ellenfél másképp fogadja a könnyű, a nehéz, a kritikus és a mágikus ütést, és új mozdulattal tér ki vagy hárít.",
-   "A gyógyulás és az erősítés is látszik a figurák mozdulatain.",
-   "Illangó képessége új jelenetet kapott: napfogyatkozás, tizenkét kigyúló óra, és délben kirobban a nap."
+   "Hetente új vásári játék: hat ügyességi minigame váltja egymást, naponta háromszor jutalomért.",
+   "Titkos ösvények a pályatérképeken: régiónként egy rejtett ösvény vezet naplóoldalhoz, ládához vagy harchoz.",
+   "A profilkártyád közvetlenül megosztható, és értesítést kapsz az új hétről, az új eventről és a World Boss visszatéréséről.",
+   "Fiók: lecserélheted az e-mail-címedet, a frissítéseket pedig mostantól aláírás védi."
   ],
   "en": [
-   "Every hero and enemy now reacts differently to light, heavy, critical and magic hits, with new moves for dodging and blocking.",
-   "Characters now visibly react when they are healed or strengthened.",
-   "Illango's ability has a new scene: a solar eclipse, twelve hours lighting up one by one, and the sun bursting out at noon."
+   "A new fair game every week: six skill minigames take turns, with rewards up to three times a day.",
+   "Secret trails on the stage maps: each region hides one that leads to a journal page, a chest or a battle.",
+   "Share your profile card directly, and get notified about a new week, a new event or the return of the World Boss.",
+   "Account: you can now change your e-mail address, and updates are protected by a signature."
   ]
  },
  "files": {
   "android": {
-   "name": "nemezis-0.24.0.apk",
-   "size": 146813683,
-   "sha256": "5852917e0c4db86e3e0041359575882950d83b72e9c4696423e53acd3aa41f1a"
+   "name": "nemezis-0.25.0.apk",
+   "size": 146901450,
+   "sha256": "6bf838b9d2df9b706f42eaaa725b76c83560cd333ccc3ecbf6e2807620aaa74e"
   },
   "setup": {
-   "name": "nemezis-setup-0.24.0.exe",
-   "size": 187939758,
-   "sha256": "c68ae29c1105113f16f741da037c8804507bd37105ad04b91c803ad022dbe06a"
+   "name": "nemezis-setup-0.25.0.exe",
+   "size": 188025136,
+   "sha256": "93dc70e9d31c1ce4ee336836149fbe57a0e072b1fa8c42f83d840f7697012abb"
   },
   "pc": {
-   "name": "nemezis-0.24.0.zip",
-   "size": 180065562,
-   "sha256": "07734fdac4322cda9e2635d0865e942e0a656bb4871f636775aba570feb98bf9"
+   "name": "nemezis-0.25.0.zip",
+   "size": 180150940,
+   "sha256": "7f43749fb407f77b62c81ad82f826559ae35d66c935f8c9f6704c0eeaa895025"
   }
- }
+ },
+ "signature": "BP5GTncXRCpMy1WkriE0ahOGWKCGv/DROT04tQ7fsI0bWMfe/BvwHq7rK1JTF+yxpofBgWzCjGzTyQ82gu8B5yftlhbp49ehSlIdHmZmJQdvDjPGdEyByM3q88p8CyrAea5OWOfxTdE7lwwUMcjeI+CaKB9iFFMT8XUhNWXkV3IYmJFSg41+ElKyTXk44FYvO836GrrGouoNiVt8QJm3LSAhhoYlMEizp8pJpdDjhlcHrP9+3Ms9bV2o3tfQ+vI0jk5I9Gn0Zwtj/xFaRJbN3nH1P894pLa6mVbLWZ4Tu4GJJaZtDz8n5O0xXBNPhi6M5NTlipDCFT7tfEftogF9r6ywVdrsrMkptp57qQBWdo+qN+H/EDT/c4oRsMwQyjpBeaLgj2d2rUUZ2cTeY2tPCjZFrlxApaOwWwzAmIyGB8lvl/+jJLL5QzcIpY05Y8Okn90qlFsKzLVHT3/KH0kzCMSrvlb+9Z2EfkxUkqHUPtUe2a9HkEpoi5HciOcqc+Y3C6S2iLlZbXZKBYDeyq8n4ltI/FKW+HCDngQMh5KmuVffQyzGICW74+n9YP3zthDKZnC0MX/jSMDH5NkG3JO8iOT1u4FOBsz8V2AkLFt3+7tvPBXYdRzddvBqutsYHkHHSJdUzkwWQ+1LA+0gsNva1YJLEkfKnGu0PSLEDEex4to="
 }
